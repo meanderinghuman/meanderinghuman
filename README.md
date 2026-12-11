@@ -41,7 +41,7 @@ achievements:
 ## `❯ ls stack/`
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,cpp,pytorch,tensorflow,sklearn,opencv,fastapi,docker,kubernetes,aws,githubactions,linux,git&perline=13&theme=dark" /><img src="https://skillicons.dev/icons?i=py,cpp,pytorch,tensorflow,sklearn,opencv,fastapi,docker,kubernetes,aws,githubactions,linux,git&perline=13&theme=light" alt="Python, C++, PyTorch, TensorFlow, scikit-learn, OpenCV, FastAPI, Docker, Kubernetes, AWS, GitHub Actions, Linux, Git" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Ccpp%2Cpytorch%2Ctensorflow%2Csklearn%2Copencv%2Cfastapi%2Cdocker%2Ckubernetes%2Caws%2Cgithubactions%2Clinux%2Cgit&perline=13&theme=dark" /><img src="https://skillicons.dev/icons?i=py,cpp,pytorch,tensorflow,sklearn,opencv,fastapi,docker,kubernetes,aws,githubactions,linux,git&perline=13&theme=light" alt="Python, C++, PyTorch, TensorFlow, scikit-learn, OpenCV, FastAPI, Docker, Kubernetes, AWS, GitHub Actions, Linux, Git" /></picture>
 </p>
 <p align="center">
   <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain" />
