@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="330" viewBox="0 0 860 330" role="img" aria-labelledby="t d">
+  <title id="t">Siddharth Pal</title>
+  <desc id="d">Terminal-style header: Siddharth Pal, M.S. Data Science at Virginia Tech, previously Research Intern at Siemens Technology. Actively looking for Summer 2027 internships in ML, AI and Data Science.</desc>
+  <style>
+    text { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
+    .cur { animation: blink 1.1s steps(1) infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+    .pulse { animation: pulse 2.4s ease-out infinite; transform-origin: 46px 290px; }
+    @keyframes pulse { 0% { opacity: .55; transform: scale(1); } 70%, 100% { opacity: 0; transform: scale(2.6); } }
+    @media (prefers-reduced-motion: reduce) { .cur, .pulse { animation: none; } }
+  </style>
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#e6e4df" stroke-width="1" opacity=".55"/></pattern>
+    <radialGradient id="glow" cx="50%" cy="0%" r="70%"><stop offset="0" stop-color="#1a7f37" stop-opacity=".08"/><stop offset="1" stop-color="#1a7f37" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="859" height="329" rx="14" fill="#ffffff" stroke="#e6e4df"/>
+  <rect x="1" y="40" width="858" height="289" fill="url(#grid)" opacity=".5"/>
+  <rect x="1" y="1" width="858" height="328" rx="14" fill="url(#glow)"/>
+  <path d="M1 40H859" stroke="#e6e4df"/>
+  <circle cx="22" cy="20" r="6" fill="#e6e4df"/><circle cx="42" cy="20" r="6" fill="#e6e4df"/><circle cx="62" cy="20" r="6" fill="#e6e4df"/>
+  <text x="84" y="24.5" font-size="12.5" fill="#6b6b6b">~/siddharth-pal — zsh</text>
+
+  <text x="32" y="78" font-size="15" fill="#1a7f37">❯ whoami</text>
+  <text x="32" y="128" font-size="44" font-weight="700" fill="#000000" letter-spacing="-1.5">Siddharth Pal<tspan class="cur" dx="8" fill="#1a7f37">█</tspan></text>
+  <text x="32" y="158" font-size="14" fill="#6b6b6b">ML &amp; AI · LLM agents · knowledge graphs · reliable machine learning</text>
+
+  <text x="32" y="190" font-size="14" fill="#6b6b6b">now</text><text x="96" y="190" font-size="14" fill="#1f1f1f">M.S. Data Science @ Virginia Tech · RA, HAIM Lab</text>
+  <text x="32" y="212" font-size="14" fill="#6b6b6b">prev</text><text x="96" y="212" font-size="14" fill="#1f1f1f">Research Intern @ Siemens Technology</text>
+
+  <text x="32" y="246" font-size="14" fill="#1a7f37">❯ cat highlights.txt</text>
+  <text x="32" y="268" font-size="14" fill="#1f1f1f"><tspan fill="#1a7f37">2×</tspan> Siemens Aavishkar winner · patent pending · IEEE TNSM 2026 · <tspan fill="#1a7f37">0.888</tspan> AUC-ROC</text>
+
+  <rect x="32" y="281" width="600" height="26" rx="6" fill="#1a7f37" fill-opacity=".09" stroke="#1a7f37" stroke-opacity=".45"/>
+  <circle class="pulse" cx="46" cy="294" r="4" fill="#1a7f37"/>
+  <circle cx="46" cy="294" r="4" fill="#1a7f37"/>
+  <text x="58" y="298.5" font-size="13" fill="#1a7f37">actively looking for Summer 2027 internships · ML / AI / Data Science</text>
+</svg>
